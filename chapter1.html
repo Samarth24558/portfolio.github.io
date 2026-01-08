@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chapter 1 – Measures of Descriptive</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css">
+
+<style>
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f9fa;
+}
+
+/* Section Card */
+.section-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  color: #007bff;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+}
+
+th {
+  background: #007bff;
+  color: white;
+  text-align: center;
+}
+
+td {
+  text-align: center;
+}
+
+.note {
+  background: #fff3cd;
+  padding: 12px;
+  border-left: 5px solid #ffc107;
+  margin-bottom: 15px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 15px;
+}
+
+footer {
+  background: #007bff;
+  color: white;
+  padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+  <div class="container">
+    <a class="navbar-brand font-weight-bold" href="index.html">
+      &lt;/&gt; Statistics Portfolio
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item ">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item active">
+          <a class="nav-link" href="chapter1.html">Chapter 1</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chapter2.html">Chapter 2</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chapter3.html">Chapter 3</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="chapter4.html">Chapter 4</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="lab_activity.html">Lab Activity</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container mt-4">
+
+<!-- Chapter Title -->
+<div class="section-card text-center">
+  <h1>CHAPTER 1</h1>
+  <h4>Measures of Descriptive Statistics</h4>
+</div>
+
+<!-- Introduction -->
+<div class="section-card">
+  <h5>Statistics</h5>
+  <p>Statistics is a branch of science dealing with collection, analysis and interpretation of data.</p>
+
+  <h5>Variables</h5>
+  <ol>
+    <li>Qualitative</li>
+    <li>Quantitative</li>
+  </ol>
+
+  <h5>Scales of Measurement</h5>
+  <ol>
+    <li>Nominal</li>
+    <li>Ordinal</li>
+    <li>Interval</li>
+    <li>Ratio</li>
+  </ol>
+</div>
+
+<!-- Frequency Distribution -->
+<div class="section-card">
+  <h2 class="text-center">Users Spent Time Online – Frequency Distribution</h2>
+
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover">
+      <thead>
+        <tr>
+          <th>Time Online</th>
+          <th>No. of Subscribers</th>
+          <th>Relative Frequency</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>90–110</td><td>3</td><td>0.04</td></tr>
+        <tr><td>110–130</td><td>6</td><td>0.08</td></tr>
+        <tr><td>130–150</td><td>14</td><td>0.20</td></tr>
+        <tr><td>150–170</td><td>22</td><td>0.31</td></tr>
+        <tr><td>170–190</td><td>19</td><td>0.27</td></tr>
+        <tr><td>190–210</td><td>4</td><td>0.05</td></tr>
+        <tr><td>210–230</td><td>2</td><td>0.02</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><th>Total</th><th>70</th><th>1.00</th></tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <img src="rfgraph.jpeg" class="img-fluid rounded mx-auto d-block">
+</div>
+
+<!-- LCF & MCF -->
+<div class="section-card">
+  <h2>Less than & More than Cumulative Frequency</h2>
+
+  <div class="note">
+    <strong>Correction Factor = (Lower limit of next class − Upper limit of previous class) / 2</strong>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table table-bordered">
+      <thead>
+        <tr>
+          <th>Length of Calls</th>
+          <th>No. of Calls</th>
+          <th>L.C.F</th>
+          <th>M.C.F</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>0.5–5.5</td><td>12</td><td>12</td><td>87</td></tr>
+        <tr><td>5.5–10.5</td><td>26</td><td>38</td><td>75</td></tr>
+        <tr><td>10.5–15.5</td><td>20</td><td>58</td><td>49</td></tr>
+        <tr><td>15.5–20.5</td><td>7</td><td>65</td><td>42</td></tr>
+        <tr><td>20.5–25.5</td><td>11</td><td>76</td><td>31</td></tr>
+        <tr><td>25.5–30.5</td><td>7</td><td>83</td><td>24</td></tr>
+        <tr><td>30.5–35.5</td><td>4</td><td>87</td><td>20</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Ogive Curve -->
+<div class="section-card text-center">
+  <h2>Ogive Curves</h2>
+  <img src="ogive.jpg" class="img-fluid rounded">
+</div>
+
+<!-- Central Tendency -->
+<div class="section-card">
+  <h2>Measures of Central Tendency</h2>
+
+  <h5>Mean</h5>
+  <p>The arithmetic mean is the most common measure of central tendency.</p>
+
+  <h5>Median</h5>
+  <p>The median is the middle value of the arranged data.</p>
+
+  <img src="formula.jpg" class="img-fluid rounded mx-auto d-block">
+</div>
+
+<!-- Box Plot -->
+<div class="section-card text-center">
+  <h2>Box Plot</h2>
+  <img src="formula2.jpg" class="img-fluid rounded">
+</div>
+
+</div>
+
+<footer class="text-center">
+  © 2026 Samarth | Statistics Portfolio
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
